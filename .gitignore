@@ -1,0 +1,10 @@
+# 模型与导出文件（体积较大，请按步骤自行训练生成）
+*.keras
+saved_model/
+
+# Python
+__pycache__/
+*.pyc
+.idea/
+.venv/
+venv/
